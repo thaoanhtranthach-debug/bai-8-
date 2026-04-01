@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookAPI", "BookAPI\BookAPI.csproj", "{97947177-99E5-4A6C-8CC3-0FD2765BF1E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookWinForm", "BookWinForm\BookWinForm.csproj", "{A2E4C785-E6C7-4EA9-93C2-B34F63406727}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{97947177-99E5-4A6C-8CC3-0FD2765BF1E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97947177-99E5-4A6C-8CC3-0FD2765BF1E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97947177-99E5-4A6C-8CC3-0FD2765BF1E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97947177-99E5-4A6C-8CC3-0FD2765BF1E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A2E4C785-E6C7-4EA9-93C2-B34F63406727}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A2E4C785-E6C7-4EA9-93C2-B34F63406727}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A2E4C785-E6C7-4EA9-93C2-B34F63406727}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A2E4C785-E6C7-4EA9-93C2-B34F63406727}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2BE19DC7-018F-4668-9E3B-1162EDEB8FCE}
+	EndGlobalSection
+EndGlobal

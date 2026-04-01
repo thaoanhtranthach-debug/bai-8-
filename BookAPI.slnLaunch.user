@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "BookAPI\\BookAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BookWinForm\\BookWinForm.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
